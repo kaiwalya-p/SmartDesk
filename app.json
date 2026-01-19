@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "SmartDesk",
+    "slug": "smartdesk",
+    "version": "1.0.0",
+    "extra": {
+      "supabaseUrl": "https://nskckxdsgdrjxvczkisp.supabase.co",
+      "supabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5za2NreGRzZ2Ryanh2Y3praXNwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzM3MTU4ODMsImV4cCI6MjA4OTI5MTg4M30.zbxqiEBgJhtoOJUXsgA0fhjinVCLF8UK_1RxrBLACPg",
+      "eas": {
+        "projectId": "1c805ffc-0c7c-4a5e-9472-4e7a7c660946"
+      }
+    },
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.kaiwalyap.smartdesk"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-notifications"
+    ],
+    "owner": "kaiwalyap"
+  }
+}
